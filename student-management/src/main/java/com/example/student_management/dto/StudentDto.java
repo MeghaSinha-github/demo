@@ -7,7 +7,7 @@ public class StudentDto {
 
     private String name;
 
-    private String email;
+    private String emailAddress;
 
     private String mobile;
 
